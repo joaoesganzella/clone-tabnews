@@ -1,3 +1,0 @@
-{
-    "rewrites": [{ "source": "/pages", "destination": "/index.js" }]
-}
